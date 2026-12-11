@@ -1,0 +1,7 @@
+.env
+__pycache__/
+*.pyc
+*.log
+osint_agent/output_ad_media/
+osint_agent/target_reports/
+*.json.tmp
